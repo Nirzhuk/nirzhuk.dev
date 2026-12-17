@@ -89,64 +89,6 @@ export const projects: Project[] = [
     },
   },
   {
-    name: 'Todo Remember',
-    url: 'https://chromewebstore.google.com/detail/todo-remember/bnbiebhgjagjlgddcedajhmiljglblje',
-    source: 'https://github.com/Nirzhuk/todo-remember',
-    description:
-      'Local-only Chrome extension for scheduled one-time, daily, weekly, and monthly tasks in the Chrome side panel. No server, no account, no network requests — tasks live in IndexedDB on your device, with reminders, notifications, and JSON backup export.',
-    stack: ['WXT', 'React', 'TypeScript', 'Dexie/IndexedDB', 'Zustand', 'Tailwind/Shadcn'],
-    builtWith: [
-      {
-        label: 'Tech',
-        items: ['WXT', 'React', 'TypeScript', 'Zustand', 'Tailwind CSS / shadcn/ui'],
-      },
-      { label: 'Data / storage', items: ['Dexie', 'IndexedDB', 'Chrome Storage API'] },
-      { label: 'Runtime', items: ['Chrome Extension Manifest V3', 'Background Service Worker'] },
-      { label: 'Platforms', items: ['Chrome Browser Extension', 'Chrome Side Panel'] },
-    ],
-    deprecated: false,
-    categories: ['Browser Extension'],
-    screenshots: {
-      web: [
-        '/projects/todo-remember/screenshot-1-tasks.png',
-        '/projects/todo-remember/screenshot-2-schedule.png',
-        '/projects/todo-remember/screenshot-3-dark.png',
-      ],
-    },
-  },
-  {
-    name: 'Alfred',
-    highlight: true,
-    url: 'https://github.com/Nirzhuk/alfred-workflows',
-    description:
-      'Local desktop app for building automations across your AI coding agents. Compose workflows as visual graphs, route them through agent CLIs like Claude Code, Codex, or Cursor with pinned skills and models, then run the sequence and keep the outputs you want. Free and open source under GPL-3.0.',
-    stack: ['Tauri', 'Rust', 'React', 'TypeScript', 'React Flow'],
-    builtWith: [
-      {
-        label: 'Tech',
-        items: ['TypeScript', 'Rust', 'React', 'Tauri', 'React Flow', 'Zustand', 'CSS', 'Vite'],
-      },
-      { label: 'Data / storage', items: ['SQLite', 'rusqlite', 'bun:sqlite', 'Cloudflare D1'] },
-      {
-        label: 'Infrastructure',
-        items: ['Cloudflare Workers', 'Docker', 'GitHub Actions', 'GitHub Releases'],
-      },
-      { label: 'Runtime', items: ['Native system WebView', 'Tokio', 'Bun'] },
-      { label: 'Platforms', items: ['macOS', 'Windows', 'Linux desktop'] },
-    ],
-    deprecated: false,
-    categories: ['Desktop App'],
-    screenshots: {
-      web: [
-        '/projects/alfred/1-workflow.png',
-        '/projects/alfred/2-activity.png',
-        '/projects/alfred/3-speak.png',
-        '/projects/alfred/4-connected-apps.png',
-        '/projects/alfred/5-native-agents.png',
-      ],
-    },
-  },
-  {
     name: 'NetHaven',
     highlight: true,
     url: 'https://nethaven.app/',
@@ -202,14 +144,44 @@ export const projects: Project[] = [
     categories: ['Mobile App', 'Web App'],
     journalSlug: 'nethaven',
     screenshots: {
-      phone: [
-        '/projects/nethaven/1.png',
-        '/projects/nethaven/2.png',
-        '/projects/nethaven/3.png',
-        '/projects/nethaven/4.png',
-        '/projects/nethaven/5.png',
-        '/projects/nethaven/6.png',
-        '/projects/nethaven/7.png',
+      web: [
+        '/projects/nethaven/1-net-worth.webp',
+        '/projects/nethaven/2-budgets.webp',
+        '/projects/nethaven/3-subscriptions.webp',
+        '/projects/nethaven/4-debt.webp',
+        '/projects/nethaven/5-savings.webp',
+      ],
+    },
+  },
+  {
+    name: 'Alfred',
+    highlight: true,
+    url: 'https://github.com/Nirzhuk/alfred-workflows',
+    description:
+      'Local desktop app for building automations across your AI coding agents. Compose workflows as visual graphs, route them through agent CLIs like Claude Code, Codex, or Cursor with pinned skills and models, then run the sequence and keep the outputs you want. Free and open source under GPL-3.0.',
+    stack: ['Tauri', 'Rust', 'React', 'TypeScript', 'React Flow'],
+    builtWith: [
+      {
+        label: 'Tech',
+        items: ['TypeScript', 'Rust', 'React', 'Tauri', 'React Flow', 'Zustand', 'CSS', 'Vite'],
+      },
+      { label: 'Data / storage', items: ['SQLite', 'rusqlite', 'bun:sqlite', 'Cloudflare D1'] },
+      {
+        label: 'Infrastructure',
+        items: ['Cloudflare Workers', 'Docker', 'GitHub Actions', 'GitHub Releases'],
+      },
+      { label: 'Runtime', items: ['Native system WebView', 'Tokio', 'Bun'] },
+      { label: 'Platforms', items: ['macOS', 'Windows', 'Linux desktop'] },
+    ],
+    deprecated: false,
+    categories: ['Desktop App'],
+    screenshots: {
+      web: [
+        '/projects/alfred/1-workflow.png',
+        '/projects/alfred/2-activity.png',
+        '/projects/alfred/3-speak.png',
+        '/projects/alfred/4-connected-apps.png',
+        '/projects/alfred/5-native-agents.png',
       ],
     },
   },
@@ -274,7 +246,7 @@ export const projects: Project[] = [
     url: 'https://snackies.app',
     description: 'Calories tracker app for your daily meals.',
     stack: ['React Native', 'Expo', 'Custom AI API (OpenAI)', 'NativeWind'],
-    deprecated: false,
+    deprecated: true,
     categories: ['Mobile App'],
   },
   {
@@ -283,7 +255,7 @@ export const projects: Project[] = [
     source: 'https://github.com/nirzhuk/interlinked.love',
     description: 'Calendar app synced with people you invite and share your schedule with them.',
     stack: ['Next.js', 'Tailwind/Shadcn', 'Stripe', 'Drizzle-ORM'],
-    deprecated: false,
+    deprecated: true,
     categories: ['Web App'],
   },
   {
@@ -302,5 +274,31 @@ export const projects: Project[] = [
     stack: ['Next.js', 'Phoenix Framework', 'Stripe', 'Tailwind/Shadcn', 'Supabase'],
     deprecated: true,
     categories: ['Web App'],
+  },
+  {
+    name: 'Todo Remember',
+    url: 'https://chromewebstore.google.com/detail/todo-remember/bnbiebhgjagjlgddcedajhmiljglblje',
+    source: 'https://github.com/Nirzhuk/todo-remember',
+    description:
+      'Local-only Chrome extension for scheduled one-time, daily, weekly, and monthly tasks in the Chrome side panel. No server, no account, no network requests — tasks live in IndexedDB on your device, with reminders, notifications, and JSON backup export.',
+    stack: ['WXT', 'React', 'TypeScript', 'Dexie/IndexedDB', 'Zustand', 'Tailwind/Shadcn'],
+    builtWith: [
+      {
+        label: 'Tech',
+        items: ['WXT', 'React', 'TypeScript', 'Zustand', 'Tailwind CSS / shadcn/ui'],
+      },
+      { label: 'Data / storage', items: ['Dexie', 'IndexedDB', 'Chrome Storage API'] },
+      { label: 'Runtime', items: ['Chrome Extension Manifest V3', 'Background Service Worker'] },
+      { label: 'Platforms', items: ['Chrome Browser Extension', 'Chrome Side Panel'] },
+    ],
+    deprecated: false,
+    categories: ['Browser Extension'],
+    screenshots: {
+      web: [
+        '/projects/todo-remember/screenshot-1-tasks.png',
+        '/projects/todo-remember/screenshot-2-schedule.png',
+        '/projects/todo-remember/screenshot-3-dark.png',
+      ],
+    },
   },
 ];
